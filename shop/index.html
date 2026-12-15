@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Thoughtful everyday objects for your desk, commute, and creative routine."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Fieldwork — Good things for good work</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js?v=1" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement-dot" aria-hidden="true"></span>
+      Small things, thoughtfully made. Free shipping over $50.
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Fieldwork home">
+        <span class="brand-mark" aria-hidden="true">f.</span>
+        <span>fieldwork</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#story">Our approach</a>
+      </nav>
+      <a class="bag-link" href="#cart-panel" aria-label="View shopping bag">
+        <span class="bag-label">Your bag</span>
+        <span class="bag-count" id="header-cart-count" aria-live="polite">0</span>
+      </a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OBJECTS FOR EVERYDAY CREATIVITY</p>
+          <h1 id="page-title">Make room for<br /><span>good work.</span></h1>
+          <p class="hero-description">
+            Useful, well-made things for the people who like making things.
+            Find your next everyday favorite.
+          </p>
+          <a class="hero-link" href="#shop">Explore the collection <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-sun"></div>
+          <div class="art-card art-card-back">IDEAS<br />IN MOTION</div>
+          <div class="art-notebook">
+            <span class="notebook-label">FIELD NOTES<br />NO. 04</span>
+            <span class="notebook-scribble">✳</span>
+            <span class="notebook-line"></span>
+            <span class="notebook-line short"></span>
+          </div>
+          <span class="art-caption">THE MAKER'S DESK, 09:14 AM</span>
+        </div>
+      </section>
+
+      <div class="shop-layout" id="shop">
+        <section class="catalog" aria-labelledby="catalog-title">
+          <div class="catalog-heading">
+            <div>
+              <p class="section-kicker">THE EVERYDAY EDIT</p>
+              <h2 id="catalog-title">Good things, useful things.</h2>
+            </div>
+            <p class="product-count" id="product-count" aria-live="polite"></p>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="filter-list" id="category-filters" aria-label="Filter products"></div>
+            <div class="catalog-tools">
+              <label class="search-field">
+                <span class="visually-hidden">Search products</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <circle cx="8.8" cy="8.8" r="5.8"></circle>
+                  <path d="m13.2 13.2 4 4"></path>
+                </svg>
+                <input id="search-input" type="search" placeholder="Find something..." autocomplete="off" />
+              </label>
+              <label class="sort-field">
+                <span class="visually-hidden">Sort products</span>
+                <select id="sort-select">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: low to high</option>
+                  <option value="price-high">Price: high to low</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <p class="empty-results" id="empty-results" hidden>
+            Nothing found just yet. Try another search or category.
+          </p>
+        </section>
+
+        <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title">
+          <div class="cart-heading">
+            <div>
+              <p class="section-kicker">YOUR LITTLE COLLECTION</p>
+              <h2 id="cart-title">Shopping bag <span id="cart-heading-count">(0)</span></h2>
+            </div>
+            <span class="cart-spark" aria-hidden="true">✳</span>
+          </div>
+
+          <div class="cart-items" id="cart-items" aria-live="polite"></div>
+          <p class="cart-empty" id="cart-empty">
+            Your bag is taking a breather.<br />
+            Add something you love.
+          </p>
+
+          <div class="cart-summary">
+            <p class="shipping-hint" id="shipping-hint">Free shipping on orders over $50.</p>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">$0</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span id="cart-shipping">—</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="cart-total">$0</span>
+            </div>
+            <button class="checkout-button" id="checkout-button" type="button" disabled>
+              Preview checkout <span aria-hidden="true">↗</span>
+            </button>
+            <p class="secure-note"><span aria-hidden="true">✦</span> A preview only — no payment needed.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="story-section" id="story" aria-labelledby="story-title">
+        <span class="story-stamp" aria-hidden="true">FW<br />STUDIO</span>
+        <div>
+          <p class="section-kicker">LESS, BUT BETTER</p>
+          <h2 id="story-title">Made to be picked up.<br /><span>Made to be kept.</span></h2>
+        </div>
+        <p>
+          We believe the best tools quietly make your day better. We choose
+          useful materials, considered details, and things that earn their place
+          in your routine.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home" aria-label="Fieldwork home">
+        <span class="brand-mark" aria-hidden="true">f.</span>
+        <span>fieldwork</span>
+      </a>
+      <p>Good things for the work in progress.</p>
+      <span>© 2026 FIELDWORK GOODS</span>
+    </footer>
+
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <div class="dialog-top">
+        <span class="dialog-stamp" aria-hidden="true">f.</span>
+        <button class="dialog-close" id="close-checkout" type="button" aria-label="Close checkout preview">×</button>
+      </div>
+      <p class="section-kicker">ONE LAST LOOK</p>
+      <h2 id="checkout-title">Your order, at a glance.</h2>
+      <p class="dialog-description">Everything look right? This is a demo checkout preview; no payment will be taken.</p>
+      <div class="checkout-items" id="checkout-items"></div>
+      <div class="checkout-totals">
+        <div class="summary-row"><span>Subtotal</span><span id="checkout-subtotal">$0</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="checkout-shipping">—</span></div>
+        <div class="summary-row summary-total"><span>Total</span><span id="checkout-total">$0</span></div>
+      </div>
+      <button class="checkout-button dialog-confirm" id="confirm-demo-order" type="button">
+        Place demo order <span aria-hidden="true">↗</span>
+      </button>
+      <p class="dialog-footnote">For learning purposes only · No real order is created</p>
+    </dialog>
+
+    <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+  </body>
+</html>
