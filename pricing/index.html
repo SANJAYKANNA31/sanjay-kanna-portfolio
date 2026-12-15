@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Straightforward plans for teams ready to do their best work."
+    />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>Orbit — Plans that grow with you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Orbit home">
+        <span class="brand-symbol" aria-hidden="true">o</span>
+        <span>orbit<span class="brand-period">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="#plans">Get started <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="home">
+      <section class="pricing-hero" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE PLANS. SERIOUS MOMENTUM.</div>
+        <h1 id="page-title">Room to do<br /><span>your best work.</span></h1>
+        <p class="hero-copy">Everything your team needs to stay in sync and move ideas forward. Start small, scale when you’re ready.</p>
+
+        <div class="billing-control" aria-label="Choose billing frequency">
+          <span class="billing-label is-selected" id="monthly-label">Monthly</span>
+          <button
+            class="billing-switch"
+            id="billing-toggle"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="yearly-label"
+          >
+            <span class="switch-knob"></span>
+          </button>
+          <span class="billing-label" id="yearly-label">Yearly</span>
+          <span class="save-pill">SAVE UP TO 20%</span>
+        </div>
+      </section>
+
+      <section class="plans-section" id="plans" aria-label="Pricing plans">
+        <div class="plan-grid">
+          <article class="plan-card" data-plan="starter">
+            <div class="plan-top">
+              <span class="plan-icon starter-icon" aria-hidden="true">✳</span>
+              <p class="plan-kicker">FOR YOUR NEXT BIG IDEA</p>
+              <h2>Starter</h2>
+              <p class="plan-description">The essentials for getting organized and building a rhythm.</p>
+              <div class="price-line">
+                <span class="currency">$</span>
+                <span class="price" data-monthly="12" data-yearly="10">12</span>
+                <span class="price-period">/ person / month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly · $120 per person">Billed monthly</p>
+              <a class="plan-cta" href="#contact">Start for free <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="plan-features">
+              <p class="feature-heading">WHAT’S INCLUDED</p>
+              <ul>
+                <li><span class="check" aria-hidden="true">✓</span> Up to 3 team members</li>
+                <li><span class="check" aria-hidden="true">✓</span> 5 active projects</li>
+                <li><span class="check" aria-hidden="true">✓</span> Shared task boards</li>
+                <li><span class="check" aria-hidden="true">✓</span> 2 GB file storage</li>
+                <li class="feature-muted"><span class="dash" aria-hidden="true">—</span> Advanced reporting</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="plan-card plan-featured" data-plan="team">
+            <span class="plan-ribbon popular-ribbon">MOST POPULAR</span>
+            <div class="plan-top">
+              <span class="plan-icon team-icon" aria-hidden="true">✦</span>
+              <p class="plan-kicker">FOR TEAMS IN THEIR FLOW</p>
+              <h2>Team</h2>
+              <p class="plan-description">More room to collaborate, share progress, and make it happen.</p>
+              <div class="price-line">
+                <span class="currency">$</span>
+                <span class="price" data-monthly="29" data-yearly="24">29</span>
+                <span class="price-period">/ person / month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly · $288 per person">Billed monthly</p>
+              <a class="plan-cta" href="#contact">Choose Team <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="plan-features">
+              <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+              <ul>
+                <li><span class="check" aria-hidden="true">✓</span> Unlimited team members</li>
+                <li><span class="check" aria-hidden="true">✓</span> Unlimited projects</li>
+                <li><span class="check" aria-hidden="true">✓</span> Timeline &amp; workload views</li>
+                <li><span class="check" aria-hidden="true">✓</span> 100 GB file storage</li>
+                <li><span class="check" aria-hidden="true">✓</span> Priority support</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="plan-card plan-best-value" data-plan="studio">
+            <span class="plan-ribbon value-ribbon">BEST VALUE</span>
+            <div class="plan-top">
+              <span class="plan-icon studio-icon" aria-hidden="true">◈</span>
+              <p class="plan-kicker">FOR BIGGER AMBITIONS</p>
+              <h2>Studio</h2>
+              <p class="plan-description">Powerful tools and thoughtful support for growing organizations.</p>
+              <div class="price-line">
+                <span class="currency">$</span>
+                <span class="price" data-monthly="79" data-yearly="64">79</span>
+                <span class="price-period">/ person / month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed yearly · $768 per person">Billed monthly</p>
+              <a class="plan-cta" href="#contact">Talk to our team <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="plan-features">
+              <p class="feature-heading">EVERYTHING IN TEAM, PLUS</p>
+              <ul>
+                <li><span class="check" aria-hidden="true">✓</span> Advanced reporting</li>
+                <li><span class="check" aria-hidden="true">✓</span> Custom workflows</li>
+                <li><span class="check" aria-hidden="true">✓</span> SSO &amp; admin controls</li>
+                <li><span class="check" aria-hidden="true">✓</span> Unlimited file storage</li>
+                <li><span class="check" aria-hidden="true">✓</span> Dedicated success partner</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <p class="price-footnote">All plans include a 14-day free trial. No credit card needed.</p>
+      </section>
+
+      <section class="faq-strip" id="faq" aria-labelledby="faq-title">
+        <div>
+          <p class="faq-eyebrow">GOOD TO KNOW</p>
+          <h2 id="faq-title">Questions? We’ve got you.</h2>
+        </div>
+        <p>Every plan starts with a 14-day free trial. Change plans or cancel any time. Need a hand choosing? <a href="mailto:hello@example.com">Talk to a real human <span aria-hidden="true">↗</span></a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">o</span><span>orbit<span class="brand-period">.</span></span></a>
+      <p>Good work happens when the busywork gets out of the way.</p>
+      <span>© 2026 ORBIT</span>
+    </footer>
+  </body>
+</html>
