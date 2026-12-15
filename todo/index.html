@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple, thoughtful task manager that keeps your list saved in this browser."
+    />
+    <meta name="theme-color" content="#f3f5ef" />
+    <title>Daybook — A little more focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Daybook home">
+        <span class="wordmark-icon" aria-hidden="true">d.</span>
+        <span>DAYBOOK</span>
+      </a>
+      <p class="topbar-note"><span class="online-dot"></span> A QUIET SPACE TO GET THINGS DONE</p>
+      <a class="topbar-link" href="#task-form">YOUR DAY <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main id="home" class="app-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="date-label"><span class="date-spark" aria-hidden="true">✳</span> YOUR PERSONAL TASK LIST</div>
+        <h1 id="page-title">A little more<br /><span>focus, please.</span></h1>
+        <p class="intro-copy">Clear your head. Choose your next step. The rest can wait.</p>
+      </section>
+
+      <section class="task-panel" aria-label="Your tasks">
+        <form class="task-form" id="task-form">
+          <label class="sr-only" for="task-input">Add a task</label>
+          <span class="input-plus" aria-hidden="true">+</span>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            placeholder="What needs your attention?"
+            maxlength="120"
+            autocomplete="off"
+            required
+          />
+          <button class="add-button" type="submit">
+            Add task <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+
+        <div class="task-toolbar">
+          <div class="filters" role="group" aria-label="Filter tasks">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span data-count="all">0</span></button>
+            <button class="filter-button" type="button" data-filter="active" aria-pressed="false">To do <span data-count="active">0</span></button>
+            <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">Done <span data-count="completed">0</span></button>
+          </div>
+          <button class="clear-button" id="clear-completed" type="button" hidden>Clear completed</button>
+        </div>
+
+        <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+        <div class="empty-state" id="empty-state">
+          <span class="empty-mark" aria-hidden="true">✳</span>
+          <p class="empty-title">Nothing on the list. Yet.</p>
+          <p class="empty-copy">Add a task above and make a little progress.</p>
+        </div>
+        <p class="task-feedback" id="task-feedback" role="status" aria-live="polite"></p>
+        <p class="storage-notice" id="storage-notice" role="alert" hidden></p>
+
+        <footer class="panel-footer">
+          <span><span class="footer-dot"></span> SAVED IN THIS BROWSER</span>
+          <span>ONE THING AT A TIME.</span>
+        </footer>
+      </section>
+
+      <p class="page-note">A SMALL TOOL FOR A MORE INTENTIONAL DAY <span aria-hidden="true">✳</span></p>
+    </main>
+  </body>
+</html>
